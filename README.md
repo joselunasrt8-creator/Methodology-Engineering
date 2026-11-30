@@ -62,6 +62,30 @@ Residual methodology-conformance outcomes, negative-capability and interaction b
 
 Residual generic evidence objects, lifecycle transitions, admissibility and sufficiency, projections, validated emission, and evidence-specific cross-repository conformance are defined in the [Residual Generic Evidence Lifecycle and Conformance Contract v1.0](RESIDUAL_GENERIC_EVIDENCE_LIFECYCLE_AND_CONFORMANCE_CONTRACT_V1_0.md). This repository owns only that reusable definition; concrete evidence and executions remain in their investigation or evidence repositories.
 
+## Evidence Status and Validation Boundary
+
+Methodology Engineering currently defines the Minimum Methodology-Engineering Contract v0.1, reusable methodology and instrument contracts, lifecycle rules, distinction ledgers, and bounded reference specializations. It also defines the Cross-Domain Structology Transfer Audit as a methodology definition and maintains residual conformance and generic evidence lifecycle contracts.
+
+These are normative definitions and design artifacts. This repository explicitly does **not** conduct research, execute methodologies, or contain investigation-specific evidence. A complete contract or a named audit definition is not evidence that the corresponding method has been executed, calibrated, or shown to produce valid findings.
+
+### What is established here
+
+- A documented minimum contract for defining, versioning, reviewing, executing, calibrating, improving, and superseding methodologies.
+- Explicit object, transformation, evidence, provenance, uncertainty, failure, lifecycle, and repository-boundary concepts.
+- A separation between methodology definitions and concrete execution events.
+- Explicit non-goals that keep domain-specific executions and evidence in their owning repositories.
+
+### What remains unestablished
+
+- Empirical effectiveness of the methodology-engineering contract across independent domains.
+- Successful execution or calibration of every methodology or instrument definition in this repository.
+- General transferability of Structology concepts or any particular methodology without independent execution evidence.
+- Scientific warrant or authority arising from a definition alone.
+
+### Next validation boundary
+
+Evaluate reusable contracts against independently executed methodology instances in their owning research repositories. Record conformance, deviations, missingness, uncertainty, failure, and outcomes there. Promote a pattern as reusable only when repeated execution evidence supports it. This repository defines methodology; it does not substitute for the evidence produced by methodology execution.
+
 ## General Model
 
 ```text
